@@ -1,1 +1,1 @@
-Welcome to the Formirovanie-Spiskov-Stomotologii wiki!
+Вики к приложению формирования списков стоматологии
